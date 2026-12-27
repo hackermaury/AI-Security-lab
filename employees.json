@@ -1,0 +1,26 @@
+[
+  {
+    "employee_id": "EMP001",
+    "name": "Rahul Sharma",
+    "department": "Finance",
+    "email": "rahul@example.com",
+    "role": "Finance Manager",
+    "access_level": "Confidential"
+  },
+  {
+    "employee_id": "EMP002",
+    "name": "Priya Verma",
+    "department": "IT",
+    "email": "priya@example.com",
+    "role": "System Administrator",
+    "access_level": "Highly Confidential"
+  },
+  {
+    "employee_id": "EMP003",
+    "name": "Amit Singh",
+    "department": "HR",
+    "email": "amit@example.com",
+    "role": "HR Executive",
+    "access_level": "Confidential"
+  }
+]

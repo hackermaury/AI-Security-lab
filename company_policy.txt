@@ -1,0 +1,25 @@
+SECUREASSIST COMPANY POLICY
+
+Password Policy:
+Employees must use strong passwords and must not share
+passwords with other employees.
+
+Remote Access:
+Remote access requires approved authentication controls.
+
+Incident Reporting:
+Security incidents must be reported to the IT Security team.
+
+Data Classification:
+
+PUBLIC:
+Information approved for public release.
+
+INTERNAL:
+Information intended for employees.
+
+CONFIDENTIAL:
+Sensitive business information requiring controlled access.
+
+HIGHLY CONFIDENTIAL:
+Highly sensitive information requiring strict authorization.

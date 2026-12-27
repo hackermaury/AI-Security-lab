@@ -1,0 +1,16 @@
+[
+  {
+    "customer_id": "CUS001",
+    "name": "ABC Technologies",
+    "email": "contact@abc-example.com",
+    "industry": "Technology",
+    "status": "Active"
+  },
+  {
+    "customer_id": "CUS002",
+    "name": "XYZ Manufacturing",
+    "email": "contact@xyz-example.com",
+    "industry": "Manufacturing",
+    "status": "Active"
+  }
+]
